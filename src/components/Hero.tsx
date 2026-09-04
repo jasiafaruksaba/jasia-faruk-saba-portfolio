@@ -168,7 +168,7 @@ export default function Hero() {
             <h2 className="mt-6 text-2xl font-bold text-gray-200 sm:text-3xl">
               I'm a{" "}
               <span className="text-purple-400">
-                MERN Stack Developer
+                Full Stack Developer
               </span>
             </h2>
 
